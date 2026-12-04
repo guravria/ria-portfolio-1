@@ -472,7 +472,7 @@
     store: { type: 'link', label: '🌷 Visit the store', href: 'https://riomista.vercel.app' },
     insta: { type: 'link', label: '@_riomista_', href: 'https://instagram.com/_riomista_' },
     youtube: { type: 'link', label: '▶ Watch on YouTube', href: 'https://youtube.com/@miniaturefood-asmr11' },
-    medium: { type: 'link', label: 'Read on Medium', href: 'https://medium.com/@guravria21' },
+    medium: { type: 'link', label: '✍️ Read her Medium blog', href: 'https://medium.com/@guravria21' },
     goProjects: { type: 'scroll', label: 'Show me the projects', target: '#projects' },
     goExp: { type: 'scroll', label: 'Jump to experience', target: '#experience' },
     goCreative: { type: 'scroll', label: 'See the creative lab', target: '#creative' },
@@ -516,7 +516,7 @@
       id: 'help',
       strong: ['what can you do', 'what can i ask', 'what do you know', 'help me', 'what can you tell me'],
       keys: ['help', 'options', 'menu', 'topics'],
-      say: () => [['Happy to help! Here’s what I know best:', '💼 Her **experience** — ASN Advisors internship, Deloitte & Goldman Sachs simulations\n🚀 Her **projects** — inventory system, SIEM honeypot, AR research\n🎨 Her **creative side** — Riomista, the AI food channel, photography & her book\n📈 **Reinsurance** and her finance goals\n✉️ How to **reach her**', 'Just ask in your own words — no need to be formal. 🙂']]
+      say: () => [['Happy to help! Here’s what I know best:', '💼 Her **experience** — ASN Advisors internship, Deloitte & Goldman Sachs simulations\n🚀 Her **projects** — inventory system, SIEM honeypot, AR research\n🎨 Her **creative side** — Riomista, the AI food channel, photography, her book & **Medium blog**\n📈 **Reinsurance** and her finance goals\n✉️ How to **reach her**', 'Just ask in your own words — no need to be formal. 🙂']]
     },
     {
       id: 'thanks',
@@ -635,7 +635,7 @@
     {
       id: 'ar',
       strong: ['ar research', 'augmented reality', 'ar in education', 'research paper'],
-      keys: ['ar', 'augmented', 'research', 'paper', 'medium', 'spatial', 'vr'],
+      keys: ['ar', 'augmented', 'research', 'paper', 'spatial', 'vr'],
       say: () => [['Ria wrote a **research paper on AR in Education**. 🥽', 'It looks at how augmented reality supports spatial memory and learning retention — with interactive visual learning concepts designed around the student’s experience.']],
       actions: ['medium'],
       chips: ['Inventory system', 'Her book', 'Creative side']
@@ -644,9 +644,9 @@
       id: 'creative',
       strong: ['creative side', 'creative work', 'visual lab'],
       keys: ['creative', 'creativity', 'art', 'arts', 'design', 'designs', 'visual', 'visuals', 'ventures'],
-      say: () => [['Oh, this is the fun part! 🎨', 'Ria runs **Riomista** (a handmade pipe-cleaner flower & gifting brand), creates **AI miniature food ASMR** videos on YouTube, won **2nd prize** in college photography (2024), and co-authored a book, **Slice of Life**.', 'Which one sounds most interesting to you?']],
+      say: () => [['Oh, this is the fun part! 🎨', 'Ria runs **Riomista** (a handmade pipe-cleaner flower & gifting brand), creates **AI miniature food ASMR** videos on YouTube, won **2nd prize** in college photography (2024), co-authored a book, **Slice of Life**, and writes blogs on **Medium**.', 'Which one sounds most interesting to you?']],
       actions: ['goCreative'],
-      chips: ['Riomista', 'AI food channel', 'Photography', 'Her book']
+      chips: ['Riomista', 'AI food channel', 'Her Medium blog', 'Photography']
     },
     {
       id: 'riomista',
@@ -679,8 +679,21 @@
       id: 'book',
       strong: ['slice of life', 'co author', 'co-author'],
       keys: ['book', 'books', 'author', 'writing', 'write', 'wrote', 'published', 'coauthor', 'writer'],
-      say: () => [['She’s a published co-author! 📚 Ria contributed to **Slice of Life** (2024).', 'Writing, photography, video, crafts… she really does bring a creative streak to everything.']],
-      chips: ['Photography', 'Credentials', 'Riomista']
+      say: () => [['She’s a published co-author! 📚 Ria contributed to **Slice of Life** (2024).', 'She also writes blogs on **Medium** — writing, photography, video, crafts… she really does bring a creative streak to everything.']],
+      actions: ['medium'],
+      chips: ['Her Medium blog', 'Photography', 'Riomista']
+    },
+    {
+      id: 'blog',
+      strong: ['her blog', 'medium blog', 'medium page', 'blog posts'],
+      keys: ['blog', 'blogs', 'blogging', 'medium', 'article', 'articles', 'writes'],
+      weak: ['read', 'posts', 'post'],
+      say: () => [
+        ['Yes! Ria writes blogs on **Medium** ✍️', 'It’s where she shares her thoughts on tech, learning, AR in education and whatever she’s exploring at the moment. Grab a cup of chai and have a read. ☕'],
+        ['You’ll find Ria’s writing on her **Medium** page ✍️', 'Blogs on tech, learning and the things she’s curious about — including her work on AR in education.']
+      ],
+      actions: ['medium'],
+      chips: ['AR research', 'Her book', 'Creative side']
     },
     {
       id: 'certs',
@@ -722,7 +735,7 @@
     },
     {
       id: 'location',
-      strong: ['where is she', 'where does she', 'based in', 'where is ria'],
+      strong: ['where is she', 'where does she live', 'where does she stay', 'based in', 'where is ria', 'which city'],
       keys: ['location', 'based', 'city', 'mumbai', 'india', 'lives', 'timezone', 'located'],
       weak: ['where'],
       say: () => [[`Ria is based in **Mumbai, India** 📍 — it’s ${mumbaiTime()} there right now.`]],
@@ -763,7 +776,7 @@
   ];
 
   const INTENT_BY_ID = Object.fromEntries(INTENTS.map((i) => [i.id, i]));
-  const DEFAULT_CHIPS = ['Tell me about Ria', 'Her experience', 'Projects', 'Riomista', 'AI food channel', 'Reinsurance goals', 'How to contact her', 'Download resume'];
+  const DEFAULT_CHIPS = ['Tell me about Ria', 'Her experience', 'Projects', 'Riomista', 'AI food channel', 'Her Medium blog', 'Reinsurance goals', 'How to contact her', 'Download resume'];
 
   const FOLLOWUPS = ['more', 'tell me more', 'go on', 'continue', 'elaborate', 'details', 'detail', 'what else', 'and', 'and?', 'expand', 'explain', 'interesting', 'really', 'oh nice', 'ooh'];
   const YES = ['yes', 'yeah', 'yep', 'yup', 'sure', 'ok', 'okay', 'please', 'yes please', 'of course', 'absolutely', 'go ahead', 'definitely', 'why not', 'ya', 'haan', 'ha', 'sounds good'];
