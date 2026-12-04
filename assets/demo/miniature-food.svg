@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 270 480">
+  <defs><linearGradient id="b" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F1EAFB"/><stop offset=".55" stop-color="#FBF3D5"/><stop offset="1" stop-color="#F7DCCD"/></linearGradient>
+  <linearGradient id="bowl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#E6DCF5"/></linearGradient></defs>
+  <rect width="270" height="480" fill="url(#b)"/>
+  <g stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round" opacity=".9"><path d="M110 170c-12-18 12-28 0-48"/><path d="M135 160c-12-18 12-28 0-48"/><path d="M160 170c-12-18 12-28 0-48"/></g>
+  <ellipse cx="135" cy="292" rx="104" ry="14" fill="#5E487E" opacity=".12"/>
+  <path d="M45 222h180c0 52-40 72-90 72s-90-20-90-72z" fill="url(#bowl)" stroke="#D9CCEA" stroke-width="3"/>
+  <ellipse cx="135" cy="222" rx="90" ry="18" fill="#F6D774"/>
+  <g stroke="#E9B949" stroke-width="4" fill="none" stroke-linecap="round"><path d="M70 222c14-8 28 8 42 0s28 8 42 0 28 8 42 0"/><path d="M84 214c12-6 24 6 36 0s24 6 36 0 24 6 36 0"/></g>
+  <circle cx="108" cy="214" r="12" fill="#fff"/><circle cx="108" cy="214" r="6" fill="#F6B54B"/>
+  <g fill="#9FD7A8"><ellipse cx="150" cy="212" rx="10" ry="5"/><ellipse cx="166" cy="220" rx="8" ry="4"/></g><circle cx="132" cy="226" r="6" fill="#F2A9A0"/>
+  <g stroke="#8670A8" stroke-width="5" stroke-linecap="round"><path d="M188 120l-34 104"/><path d="M204 124l-38 100"/></g>
+  <rect x="68" y="340" width="134" height="30" rx="15" fill="#fff" opacity=".85"/>
+  <text x="135" y="360" text-anchor="middle" font-family="monospace" font-size="11" fill="#5E487E">tiny ramen • asmr</text>
+  <g transform="translate(135 420)"><circle r="22" fill="#5E487E"/><path d="M-6-10l16 10-16 10z" fill="#fff"/></g>
+</svg>

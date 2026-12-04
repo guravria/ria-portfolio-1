@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#FAF7F2" />
+  <meta name="description" content="Ria Gurav — Mumbai CS graduate blending Python, SQL & Excel with operations, reinsurance learning and creative media." />
+  <title>Ria Gurav | Computer Science, Operations & Creative Systems</title>
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- SVG Icon Sprite -->
+  <svg xmlns="http://www.w3.org/2000/svg" class="svg-sprite" aria-hidden="true">
+    <symbol id="icon-arrow-up-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M7 17L17 7"></path><path d="M7 7h10v10"></path>
+    </symbol>
+    <symbol id="icon-arrow-up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 19V5"></path><path d="m5 12 7-7 7 7"></path>
+    </symbol>
+    <symbol id="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M18 6L6 18"></path><path d="M6 6l12 12"></path>
+    </symbol>
+    <symbol id="icon-refresh" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M21 12a9 9 0 0 0-9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"></path><path d="M3 3v5h5"></path>
+      <path d="M3 12a9 9 0 0 0 9 9 9.75 9.75 0 0 0 6.74-2.74L21 16"></path><path d="M16 21h5v-5"></path>
+    </symbol>
+    <symbol id="icon-sparkles" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3Z"></path>
+    </symbol>
+    <symbol id="icon-layers" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="m12.83 2.18a2 2 0 0 0-1.66 0L2.6 6.08a1 1 0 0 0 0 1.83l8.58 3.91a2 2 0 0 0 1.66 0l8.58-3.9a1 1 0 0 0 0-1.83Z"></path>
+      <path d="m2.6 12.08 8.58 3.9a2 2 0 0 0 1.66 0l8.58-3.9"></path><path d="m2.6 17.08 8.58 3.9a2 2 0 0 0 1.66 0l8.58-3.9"></path>
+    </symbol>
+    <symbol id="icon-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"></path>
+    </symbol>
+    <symbol id="icon-compass" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="12" cy="12" r="10"></circle><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon>
+    </symbol>
+    <symbol id="icon-image" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <rect width="18" height="18" x="3" y="3" rx="2" ry="2"></rect><circle cx="9" cy="9" r="2"></circle><path d="m21 15-3.086-3.086a2 2 0 0 0-2.828 0L6 21"></path>
+    </symbol>
+    <symbol id="icon-play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <polygon points="6 3 20 12 6 21 6 3"></polygon>
+    </symbol>
+    <symbol id="icon-home" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M3 10.5 12 3l9 7.5"></path><path d="M5 9.5V20a1 1 0 0 0 1 1h4v-6h4v6h4a1 1 0 0 0 1-1V9.5"></path>
+    </symbol>
+    <symbol id="icon-briefcase" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <rect width="20" height="14" x="2" y="7" rx="2"></rect><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+    </symbol>
+    <symbol id="icon-code" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="m16 18 6-6-6-6"></path><path d="m8 6-6 6 6 6"></path>
+    </symbol>
+    <symbol id="icon-palette" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="13.5" cy="6.5" r="1.2"></circle><circle cx="17.5" cy="10.5" r="1.2"></circle><circle cx="8.5" cy="7.5" r="1.2"></circle><circle cx="6.5" cy="12.5" r="1.2"></circle>
+      <path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.93 0 1.65-.75 1.65-1.69 0-.44-.18-.84-.44-1.13-.29-.29-.44-.65-.44-1.13a1.64 1.64 0 0 1 1.67-1.67h2c3.05 0 5.56-2.5 5.56-5.55C21.97 6.01 17.46 2 12 2z"></path>
+    </symbol>
+    <symbol id="icon-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <rect width="20" height="16" x="2" y="4" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+    </symbol>
+    <symbol id="icon-send" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M22 2 11 13"></path><path d="M22 2 15 22l-4-9-9-4 20-7z"></path>
+    </symbol>
+    <symbol id="icon-download" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><path d="m7 10 5 5 5-5"></path><path d="M12 15V3"></path>
+    </symbol>
+    <symbol id="icon-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path>
+    </symbol>
+    <symbol id="icon-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path><circle cx="12" cy="10" r="3"></circle>
+    </symbol>
+    <symbol id="icon-book" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"></path>
+    </symbol>
+  </svg>
+
+  <!-- Welcome Curtain -->
+  <div id="welcomeCurtain" class="welcome-curtain">
+    <div class="curtain-orbs" aria-hidden="true"><span></span><span></span><span></span></div>
+    <div class="curtain-content">
+      <span class="curtain-logo">RG</span>
+      <span class="curtain-tag">PORTFOLIO • MUMBAI</span>
+      <h1 class="curtain-title">
+        <span class="cw" style="--i:0">Welcome</span> <span class="cw" style="--i:1">to</span> <span class="cw" style="--i:2">Ria</span> <span class="cw" style="--i:3">Gurav’s</span> <span class="cw" style="--i:4">Studio.</span>
+      </h1>
+      <p class="curtain-sub">Systems • Operations & Reinsurance Growth • Creative Media</p>
+      <div class="curtain-loader"><div class="curtain-bar"></div></div>
+      <button id="skipCurtainBtn" type="button" class="skip-btn">
+        Enter Portfolio
+        <svg class="svg-icon sm" aria-hidden="true"><use href="#icon-arrow-up-right"></use></svg>
+      </button>
+    </div>
+  </div>
+
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <div class="ambient" aria-hidden="true">
+    <span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span>
+  </div>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <!-- Navbar (desktop: sticky glass pill) -->
+  <header class="navbar" id="navbar">
+    <a href="#home" class="logo">
+      <span class="logo-mark">RG</span> ria.gurav
+    </a>
+    <nav class="nav-links" id="navLinks" aria-label="Primary">
+      <span class="nav-indicator" id="navIndicator" aria-hidden="true"></span>
+      <a href="#experience" data-section="experience">Experience</a>
+      <a href="#projects" data-section="projects">Projects</a>
+      <a href="#creative" data-section="creative">Visuals & Ventures</a>
+      <a href="#contact" data-section="contact">Connect</a>
+    </nav>
+    <button id="openAiBtn" type="button" class="nav-ai-btn" aria-controls="aiDrawer">
+      <svg class="svg-icon" aria-hidden="true"><use href="#icon-sparkles"></use></svg>
+      Ask AI
+    </button>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <div class="hero-meta-row rise" style="--d:0">
+            <span class="hero-badge butter"><span class="pulse-dot"></span> BSc CS • 8.90 CGPA</span>
+            <span class="hero-badge"><svg class="svg-icon xs" aria-hidden="true"><use href="#icon-pin"></use></svg><span id="mumbaiClock">Mumbai • IST</span></span>
+          </div>
+
+          <h1>
+            <span class="w rise" style="--d:.1">Structured</span>
+            <span class="w rise" style="--d:.2"><span class="highlight">systems</span>,</span>
+            <span class="w rise" style="--d:.3">visual</span>
+            <span class="w rise" style="--d:.4"><span class="italic-accent">craft</span>.</span>
+          </h1>
+
+          <p class="hero-sub rise" style="--d:.5">
+            I’m <strong>Ria Gurav</strong> — a Mumbai CS graduate mixing Python, SQL, and Excel with hands-on web & legal-ops work, active learning in <strong>reinsurance</strong> & finance, and creative brands like <strong>Riomista</strong> and <strong>@miniaturefood-asmr11</strong>.
+          </p>
+
+          <div class="hero-actions rise" style="--d:.6">
+            <a href="#projects" class="btn btn-primary">
+              See Work <svg class="svg-icon sm" aria-hidden="true"><use href="#icon-arrow-up-right"></use></svg>
+            </a>
+            <a href="Ria Gurav Resume.pdf" download class="btn btn-secondary">
+              <svg class="svg-icon sm" aria-hidden="true"><use href="#icon-download"></use></svg> Resume PDF
+            </a>
+          </div>
+
+          <div class="social-strip rise" style="--d:.7">
+            <a href="https://github.com/guravria" target="_blank" rel="noreferrer">GitHub <svg class="svg-icon sm" aria-hidden="true"><use href="#icon-arrow-up-right"></use></svg></a>
+            <a href="https://linkedin.com/in/ria-g-a3494935b" target="_blank" rel="noreferrer">LinkedIn <svg class="svg-icon sm" aria-hidden="true"><use href="#icon-arrow-up-right"></use></svg></a>
+            <a href="https://youtube.com/@miniaturefood-asmr11" target="_blank" rel="noreferrer">YouTube <svg class="svg-icon sm" aria-hidden="true"><use href="#icon-arrow-up-right"></use></svg></a>
+            <a href="https://instagram.com/_riomista_" target="_blank" rel="noreferrer">Riomista <svg class="svg-icon sm" aria-hidden="true"><use href="#icon-arrow-up-right"></use></svg></a>
+          </div>
+        </div>
+
+        <!-- Portrait -->
+        <div class="hero-portrait-wrap rise" style="--d:.35">
+          <div class="portrait-ring" aria-hidden="true"></div>
+          <div class="portrait-card" id="portraitCard">
+            <img src="assets/ria-portrait.jpg" alt="Ria Gurav portrait" onerror="this.onerror=function(){this.style.display='none';this.nextElementSibling.style.display='flex'};this.classList.add('is-demo');this.src='assets/demo/portrait.svg'" />
+            <div class="portrait-placeholder">
+              <span class="mono-label">YOUR PHOTO HERE</span>
+              <p>Save portrait as <code>assets/ria-portrait.jpg</code></p>
+            </div>
+            <div class="portrait-caption">
+              <strong>Ria Gurav</strong>
+              <span>Mumbai • CS, Ops & Creative</span>
+            </div>
+          </div>
+          <span class="sticker sticker-1">✦ Open to new domains</span>
+          <span class="sticker sticker-2">🌷 Riomista founder</span>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="metrics-strip">
+          <div class="metric-box rise" style="--d:.75">
+            <span class="metric-num" data-count="8.90" data-decimals="2">8.90</span>
+            <span class="metric-label">BSc CS CGPA</span>
+          </div>
+          <div class="metric-box butter-tint rise" style="--d:.82">
+            <span class="metric-num">Reinsurance</span>
+            <span class="metric-label">Active Learning & MBA Goal</span>
+          </div>
+          <div class="metric-box rise" style="--d:.89">
+            <span class="metric-num" data-count="7" data-suffix="+">7+</span>
+            <span class="metric-label">Tech, PM & AI Credentials</span>
+          </div>
+          <div class="metric-box lavender-tint rise" style="--d:.96">
+            <span class="metric-num"><span data-count="2">2</span> Brands</span>
+            <span class="metric-label">Riomista & AI Food ASMR</span>
+          </div>
+        </div>
+      </div>
+
+      <a href="#role-fit" class="scroll-cue rise" style="--d:1.1" aria-label="Scroll to next section">
+        <span class="scroll-mouse"><span></span></span>
+      </a>
+    </section>
+
+    <!-- Skills marquee -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>Python</span><i>✦</i><span>SQL</span><i>✦</i><span>Excel</span><i>✦</i><span>Reinsurance</span><i>✦</i><span>Legal Docs</span><i>✦</i><span>Web Builds</span><i>✦</i><span>SIEM & Security</span><i>✦</i><span>UX Research</span><i>✦</i><span>AI Video</span><i>✦</i><span>Photography</span><i>✦</i>
+        <span>Python</span><i>✦</i><span>SQL</span><i>✦</i><span>Excel</span><i>✦</i><span>Reinsurance</span><i>✦</i><span>Legal Docs</span><i>✦</i><span>Web Builds</span><i>✦</i><span>SIEM & Security</span><i>✦</i><span>UX Research</span><i>✦</i><span>AI Video</span><i>✦</i><span>Photography</span><i>✦</i>
+      </div>
+    </div>
+
+    <!-- ============ QUICK LENS ============ -->
+    <section id="role-fit" class="panel panel-lavender reveal">
+      <span class="panel-deco deco-tr" aria-hidden="true"></span>
+      <div class="panel-inner">
+        <div class="section-header">
+          <div class="section-title">
+            <span class="section-num">✦</span>
+            <div>
+              <span class="eyebrow">QUICK LENS</span>
+              <h2>What I Bring</h2>
+            </div>
+          </div>
+
+          <div class="role-tabs seg" role="tablist" aria-label="Focus areas">
+            <span class="seg-indicator" aria-hidden="true"></span>
+            <button class="role-tab active" type="button" role="tab" aria-selected="true" data-role="all">All</button>
+            <button class="role-tab" type="button" role="tab" aria-selected="false" data-role="operations">Ops & Reinsurance</button>
+            <button class="role-tab" type="button" role="tab" aria-selected="false" data-role="security">Tech & Security</button>
+            <button class="role-tab" type="button" role="tab" aria-selected="false" data-role="creative">Visual & AI</button>
+          </div>
+        </div>
+
+        <div class="card role-showcase-card reveal" style="--d:.1s">
+          <div class="role-content" id="roleContent">
+            <div class="role-showcase-top">
+              <div class="role-icon-badge" id="roleIconWrap">
+                <svg class="svg-icon md" aria-hidden="true"><use href="#icon-layers"></use></svg>
+              </div>
+              <div>
+                <span class="mono-label" id="roleEyebrow">OVERVIEW</span>
+                <h3 id="roleTitle">Organized Execution + Creative Curiosity</h3>
+              </div>
+            </div>
+            <p id="roleSummary" class="role-summary">
+              Hands-on internship deliverables (live website, letterheads, manuals, PPTs, Excel), CS & security builds, active reinsurance study, and visual media projects.
+            </p>
+            <div class="role-deliverables" id="roleDeliverables">
+              <div class="deliverable-pill"><strong>ASN Advisors:</strong> Live Site, Docs & Excel</div>
+              <div class="deliverable-pill"><strong>Learning:</strong> Reinsurance & Finance Path</div>
+              <div class="deliverable-pill"><strong>Creative:</strong> Riomista & Miniature Food ASMR</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCE ============ -->
+    <section id="experience" class="panel panel-white reveal">
+      <span class="panel-deco deco-bl deco-butter" aria-hidden="true"></span>
+      <div class="panel-inner">
+        <div class="section-header">
+          <div class="section-title">
+            <span class="section-num">01</span>
+            <div>
+              <span class="eyebrow">EXPERIENCE</span>
+              <h2>Internships & Simulations</h2>
+            </div>
+          </div>
+          <p class="section-lede">Real deliverables first, then focused simulations with global firms.</p>
+        </div>
+
+        <div class="exp-grid">
+          <article class="card exp-card featured-exp reveal" style="--d:.05s">
+            <div class="exp-icon" aria-hidden="true"><svg class="svg-icon md"><use href="#icon-briefcase"></use></svg></div>
+            <div class="exp-body">
+              <div class="exp-meta">
+                <span class="mono-date">1-Month Internship • Mumbai</span>
+                <span class="badge-solid"><span class="live-dot"></span> Live Role</span>
+              </div>
+              <h3>Web, Operations & Legal Documentation Intern</h3>
+              <p class="exp-org">Under Legal Counsel / ASN Advisors</p>
+              <p>Built a live website and designed official letterheads, operational manuals, PPT decks, and Excel tracking sheets.</p>
+              <div class="exp-chips"><span>Live Website</span><span>Letterheads</span><span>Manuals</span><span>PPT Decks</span><span>Excel Trackers</span></div>
+            </div>
+          </article>
+
+          <article class="card exp-card reveal" style="--d:.12s">
+            <div class="exp-meta">
+              <span class="mono-date">03/2026 • Forage</span>
+              <span class="badge-soft">Deloitte</span>
+            </div>
+            <h3>Cyber Security Simulation</h3>
+            <p>Threat detection, vulnerability analysis, and a Python SIEM + honeypot prototype parsing live logs.</p>
+          </article>
+
+          <article class="card exp-card reveal" style="--d:.19s">
+            <div class="exp-meta">
+              <span class="mono-date">Forage</span>
+              <span class="badge-soft">Goldman Sachs</span>
+            </div>
+            <h3>Internal Audit Simulation</h3>
+            <p>Risk governance, audit controls, and compliance workflows.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section id="projects" class="panel panel-butter reveal">
+      <span class="panel-deco deco-tr deco-lavender" aria-hidden="true"></span>
+      <div class="panel-inner">
+        <div class="section-header">
+          <div class="section-title">
+            <span class="section-num">02</span>
+            <div>
+              <span class="eyebrow">PROJECTS</span>
+              <h2>Selected Builds</h2>
+            </div>
+          </div>
+
+          <div class="filter-group seg seg-soft" role="tablist" aria-label="Filter projects">
+            <span class="seg-indicator" aria-hidden="true"></span>
+            <button class="filter-btn active" type="button" role="tab" aria-selected="true" data-filter="all">All</button>
+            <button class="filter-btn" type="button" role="tab" aria-selected="false" data-filter="systems">Systems</button>
+            <button class="filter-btn" type="button" role="tab" aria-selected="false" data-filter="ux">UX & AR</button>
+          </div>
+        </div>
+
+        <div class="projects-grid">
+          <article class="card project-card reveal" style="--d:.05s" data-category="systems">
+            <div class="card-thumb thumb-lavender">
+              <img src="assets/project-inventory.jpg" alt="Inventory Management System preview" onerror="this.onerror=function(){this.style.display='none';this.nextElementSibling.style.display='flex'};this.classList.add('is-demo');this.src='assets/demo/inventory.svg'" />
+              <div class="thumb-fallback"><span>SQL + STOCK UI</span></div>
+            </div>
+            <div class="card-top">
+              <span class="tag">Full-Stack • SQL</span>
+              <button class="lens-toggle" type="button" data-target="p1" aria-label="Switch to UX view">
+                <svg class="svg-icon xs" aria-hidden="true"><use href="#icon-refresh"></use></svg>
+                <span>UX</span>
+              </button>
+            </div>
+            <h3>Intelligent Inventory System</h3>
+            <div class="card-body" id="p1">
+              <p class="view-tech">Real-time stock tracking, normalized database tables, and fast queries.</p>
+              <p class="view-ux hidden">Clean, low-friction stock entry and monitoring screens.</p>
+            </div>
+            <div class="card-footer">
+              <div class="tech-stack"><span>Python</span><span>SQL</span></div>
+              <a href="https://github.com/guravria" target="_blank" rel="noreferrer" class="repo-link">Repo <svg class="svg-icon sm" aria-hidden="true"><use href="#icon-arrow-up-right"></use></svg></a>
+            </div>
+          </article>
+
+          <article class="card project-card reveal" style="--d:.12s" data-category="systems">
+            <div class="card-thumb thumb-butter">
+              <img src="assets/project-siem.jpg" alt="SIEM and Honeypot preview" onerror="this.onerror=function(){this.style.display='none';this.nextElementSibling.style.display='flex'};this.classList.add('is-demo');this.src='assets/demo/siem.svg'" />
+              <div class="thumb-fallback"><span>HONEYPOT + LOGS</span></div>
+            </div>
+            <div class="card-top">
+              <span class="tag">Security • Python</span>
+              <button class="lens-toggle" type="button" data-target="p2" aria-label="Switch to UX view">
+                <svg class="svg-icon xs" aria-hidden="true"><use href="#icon-refresh"></use></svg>
+                <span>UX</span>
+              </button>
+            </div>
+            <h3>SIEM & Honeypot System</h3>
+            <div class="card-body" id="p2">
+              <p class="view-tech">Simulated decoy endpoints, parsed live logs in Python, and automated alerts.</p>
+              <p class="view-ux hidden">Clear alert summaries so suspicious activity stands out fast.</p>
+            </div>
+            <div class="card-footer">
+              <div class="tech-stack"><span>Python</span><span>SIEM</span></div>
+              <a href="https://github.com/guravria" target="_blank" rel="noreferrer" class="repo-link">Repo <svg class="svg-icon sm" aria-hidden="true"><use href="#icon-arrow-up-right"></use></svg></a>
+            </div>
+          </article>
+
+          <article class="card project-card reveal" style="--d:.19s" data-category="ux">
+            <div class="card-thumb thumb-peach">
+              <img src="assets/project-ar.jpg" alt="AR in Education research preview" onerror="this.onerror=function(){this.style.display='none';this.nextElementSibling.style.display='flex'};this.classList.add('is-demo');this.src='assets/demo/ar.svg'" />
+              <div class="thumb-fallback"><span>AR • UX STUDY</span></div>
+            </div>
+            <div class="card-top">
+              <span class="tag">AR • Research</span>
+              <button class="lens-toggle" type="button" data-target="p3" aria-label="Switch to Tech view">
+                <svg class="svg-icon xs" aria-hidden="true"><use href="#icon-refresh"></use></svg>
+                <span>Tech</span>
+              </button>
+            </div>
+            <h3>AR in Education</h3>
+            <div class="card-body" id="p3">
+              <p class="view-tech">Research paper on how AR supports spatial memory and learning retention.</p>
+              <p class="view-ux hidden">Interactive visual learning concepts designed around student UX.</p>
+            </div>
+            <div class="card-footer">
+              <div class="tech-stack"><span>UX</span><span>AR</span></div>
+              <a href="https://medium.com/@guravria21" target="_blank" rel="noreferrer" class="repo-link">Read <svg class="svg-icon sm" aria-hidden="true"><use href="#icon-arrow-up-right"></use></svg></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CREATIVE ============ -->
+    <section id="creative" class="panel panel-peach reveal">
+      <span class="panel-deco deco-bl deco-lavender" aria-hidden="true"></span>
+      <div class="panel-inner">
+        <div class="section-header">
+          <div class="section-title">
+            <span class="section-num">03</span>
+            <div>
+              <span class="eyebrow">VISUAL & CREATIVE LAB</span>
+              <h2>AI Media, Riomista & Photography</h2>
+            </div>
+          </div>
+        </div>
+
+        <div class="card ai-media-showcase reveal" style="--d:.05s">
+          <div class="media-info">
+            <span class="pill-mini butter">AI VIDEO • @miniaturefood-asmr11</span>
+            <h3>AI Miniature Food ASMR</h3>
+            <p>Short vertical AI-generated miniature cooking videos with crisp sound pacing and visual prompts.</p>
+            <div class="bento-links">
+              <a href="https://youtube.com/@miniaturefood-asmr11" target="_blank" rel="noreferrer">
+                Watch on YouTube <svg class="svg-icon sm" aria-hidden="true"><use href="#icon-arrow-up-right"></use></svg>
+              </a>
+            </div>
+          </div>
+          <div class="shorts-preview-box">
+            <div class="shorts-frame">
+              <img src="assets/miniature-food.jpg" alt="Miniature Food ASMR preview" class="shorts-img" onerror="this.onerror=function(){this.style.display='none';this.nextElementSibling.style.display='flex'};this.classList.add('is-demo');this.src='assets/demo/miniature-food.svg'" />
+              <div class="shorts-fallback">
+                <div class="play-circle"><svg class="svg-icon md" aria-hidden="true"><use href="#icon-play"></use></svg></div>
+                <strong>@miniaturefood-asmr11</strong>
+                <span>Add <code>assets/miniature-food.jpg</code></span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="bento-grid">
+          <div class="card bento-item tinted reveal" style="--d:.08s">
+            <div class="card-thumb sm-thumb">
+              <img src="assets/riomista-preview.jpg" alt="Riomista pipe cleaner flowers" onerror="this.onerror=function(){this.style.display='none';this.nextElementSibling.style.display='flex'};this.classList.add('is-demo');this.src='assets/demo/riomista.svg'" />
+              <div class="thumb-fallback"><span>RIOMISTA • @_riomista_</span></div>
+            </div>
+            <span class="pill-mini">BRAND & STOREFRONT</span>
+            <h3>Riomista</h3>
+            <p>Handmade pipe-cleaner floral & gifting brand with a live Vercel storefront.</p>
+            <div class="bento-links">
+              <a href="https://riomista.vercel.app" target="_blank" rel="noreferrer">Store <svg class="svg-icon sm" aria-hidden="true"><use href="#icon-arrow-up-right"></use></svg></a>
+              <a href="https://instagram.com/_riomista_" target="_blank" rel="noreferrer">Instagram <svg class="svg-icon sm" aria-hidden="true"><use href="#icon-arrow-up-right"></use></svg></a>
+            </div>
+          </div>
+
+          <div class="card bento-item butter-card reveal" style="--d:.15s">
+            <div class="card-thumb sm-thumb">
+              <img src="assets/prize-photo.jpg" alt="2nd prize college photo" onerror="this.onerror=function(){this.style.display='none';this.nextElementSibling.style.display='flex'};this.classList.add('is-demo');this.src='assets/demo/prize-photo.svg'" />
+              <div class="thumb-fallback"><span>2ND PRIZE PHOTO (2024)</span></div>
+            </div>
+            <span class="pill-mini">2ND PRIZE • 2024</span>
+            <h3>College Photography</h3>
+            <p>Award-winning frame from our 2024 college competition.</p>
+            <button id="openLightboxBtn" type="button" class="lightbox-trigger">
+              <svg class="svg-icon sm" aria-hidden="true"><use href="#icon-image"></use></svg>
+              <span>Open Lightbox</span>
+            </button>
+          </div>
+
+          <div class="card bento-item reveal" style="--d:.22s">
+            <div class="bento-icon" aria-hidden="true"><svg class="svg-icon md"><use href="#icon-book"></use></svg></div>
+            <span class="pill-mini">BOOK & CERTIFICATIONS</span>
+            <h3>Slice of Life & Credentials</h3>
+            <p>Co-author of <em>Slice of Life</em> (2024) • CBRE PM Simulation • Yuva AI • ISRO Hackathon • Agentic AI • Excel.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONNECT ============ -->
+    <section id="contact" class="panel panel-contact reveal">
+      <span class="panel-deco deco-tr deco-butter" aria-hidden="true"></span>
+      <span class="panel-deco deco-bl deco-lavender" aria-hidden="true"></span>
+      <div class="panel-inner contact-inner">
+        <span class="section-num">04</span>
+        <span class="eyebrow">MUMBAI • OPEN TO LEARNING NEW DOMAINS</span>
+        <h2>Let’s connect.</h2>
+        <p>Open to operations, reinsurance/analyst learning roles, documentation, and web work.</p>
+        <div class="contact-actions">
+          <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=guravria21@gmail.com&amp;su=Hello%20Ria%20%E2%80%94%20from%20your%20portfolio" target="_blank" rel="noreferrer" class="btn btn-primary">
+            <svg class="svg-icon sm" aria-hidden="true"><use href="#icon-mail"></use></svg> Email Ria
+          </a>
+          <button id="copyEmailBtn" type="button" class="copy-btn" data-email="guravria21@gmail.com">
+            <svg class="svg-icon sm" aria-hidden="true"><use href="#icon-copy"></use></svg> <span>Copy Email</span>
+          </button>
+          <button type="button" class="btn btn-secondary" data-open-ai>
+            <svg class="svg-icon sm" aria-hidden="true"><use href="#icon-sparkles"></use></svg> Ask her AI
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 <strong>Ria Gurav</strong> • Mumbai</p>
+    <div class="footer-links">
+      <a href="https://linkedin.com/in/ria-g-a3494935b" target="_blank" rel="noreferrer">LinkedIn</a>
+      <a href="https://github.com/guravria" target="_blank" rel="noreferrer">GitHub</a>
+      <a href="https://youtube.com/@miniaturefood-asmr11" target="_blank" rel="noreferrer">YouTube</a>
+    </div>
+    <a href="#home" class="to-top" aria-label="Back to top">
+      <svg class="svg-icon sm" aria-hidden="true"><use href="#icon-arrow-up"></use></svg>
+    </a>
+  </footer>
+
+  <!-- Mobile floating liquid-glass dock -->
+  <nav class="dock" id="dock" aria-label="Quick navigation">
+    <span class="dock-blob" id="dockBlob" aria-hidden="true"></span>
+    <a href="#home" class="dock-item active" data-section="home">
+      <svg class="svg-icon" aria-hidden="true"><use href="#icon-home"></use></svg><span class="dock-label">Home</span>
+    </a>
+    <a href="#experience" class="dock-item" data-section="experience">
+      <svg class="svg-icon" aria-hidden="true"><use href="#icon-briefcase"></use></svg><span class="dock-label">Work</span>
+    </a>
+    <a href="#projects" class="dock-item" data-section="projects">
+      <svg class="svg-icon" aria-hidden="true"><use href="#icon-code"></use></svg><span class="dock-label">Builds</span>
+    </a>
+    <a href="#creative" class="dock-item" data-section="creative">
+      <svg class="svg-icon" aria-hidden="true"><use href="#icon-palette"></use></svg><span class="dock-label">Creative</span>
+    </a>
+    <a href="#contact" class="dock-item" data-section="contact">
+      <svg class="svg-icon" aria-hidden="true"><use href="#icon-mail"></use></svg><span class="dock-label">Connect</span>
+    </a>
+    <span class="dock-sep" aria-hidden="true"></span>
+    <button type="button" class="dock-ai" id="dockAiBtn" aria-label="Ask Ria’s AI" aria-controls="aiDrawer">
+      <svg class="svg-icon" aria-hidden="true"><use href="#icon-sparkles"></use></svg>
+    </button>
+  </nav>
+
+  <!-- Lightbox Modal -->
+  <div id="photoLightbox" class="modal" aria-hidden="true">
+    <div class="modal-backdrop" id="closeLightboxBg"></div>
+    <div class="modal-card polaroid-modal" role="dialog" aria-label="Prize-winning photograph">
+      <button id="closeLightboxBtn" type="button" class="modal-close" aria-label="Close">
+        <svg class="svg-icon sm" aria-hidden="true"><use href="#icon-close"></use></svg>
+      </button>
+      <div class="polaroid-frame">
+        <img src="assets/prize-photo.jpg" alt="2nd Prize Photography Entry" onerror="this.onerror=null; this.src='assets/demo/prize-photo.svg'" />
+      </div>
+      <div class="polaroid-caption">
+        <strong>2nd Prize — College Photography (2024)</strong>
+        <p>Add your winning photo at <code>assets/prize-photo.jpg</code>.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- AI Assistant -->
+  <div class="ai-backdrop" id="aiBackdrop" aria-hidden="true"></div>
+  <section id="aiDrawer" class="ai-drawer" role="dialog" aria-labelledby="aiTitle" aria-hidden="true">
+    <div class="ai-handle" id="aiHandle" aria-hidden="true"><span></span></div>
+    <div class="ai-header" id="aiHeader">
+      <div class="ai-identity">
+        <div class="ai-avatar">RG<span class="ai-online"></span></div>
+        <div>
+          <strong id="aiTitle">Ria’s Assistant</strong>
+          <span id="aiStatus" class="ai-status">Online • replies instantly</span>
+        </div>
+      </div>
+      <div class="ai-header-actions">
+        <button id="resetAiBtn" type="button" class="icon-btn" aria-label="Start a new chat" title="Start over">
+          <svg class="svg-icon sm" aria-hidden="true"><use href="#icon-refresh"></use></svg>
+        </button>
+        <button id="closeAiBtn" type="button" class="icon-btn" aria-label="Close assistant">
+          <svg class="svg-icon sm" aria-hidden="true"><use href="#icon-close"></use></svg>
+        </button>
+      </div>
+    </div>
+    <div id="aiMessages" class="ai-messages" aria-live="polite"></div>
+    <div class="ai-prompts" id="aiPrompts"></div>
+    <form id="aiForm" class="ai-input-row" autocomplete="off">
+      <input type="text" id="aiInput" placeholder="Ask me anything about Ria…" maxlength="300" aria-label="Your message" />
+      <button type="submit" id="aiSend" aria-label="Send message" disabled>
+        <svg class="svg-icon" aria-hidden="true"><use href="#icon-send"></use></svg>
+      </button>
+    </form>
+    <p class="ai-footnote">A friendly guide built from Ria’s portfolio — for anything else, email her directly.</p>
+  </section>
+
+  <div class="ai-nudge" id="aiNudge" role="status">
+    <button type="button" class="nudge-body" id="nudgeOpen">
+      <span class="nudge-avatar">RG</span>
+      <span><strong>Hi there 👋</strong><br>Curious about Ria? Ask me anything.</span>
+    </button>
+    <button type="button" class="nudge-close" id="nudgeClose" aria-label="Dismiss">
+      <svg class="svg-icon xs" aria-hidden="true"><use href="#icon-close"></use></svg>
+    </button>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

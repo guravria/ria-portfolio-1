@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 220">
+  <defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F4EFFB"/><stop offset="1" stop-color="#FCEEE6"/></linearGradient></defs>
+  <rect width="480" height="220" fill="url(#b)"/>
+  <g stroke="#7FBF8C" stroke-width="5" fill="none" stroke-linecap="round"><path d="M240 220c0-50-4-90-40-130"/><path d="M240 220c0-60 4-100 0-140"/><path d="M240 220c0-50 6-90 46-128"/><path d="M240 220c-6-40-40-60-86-70"/><path d="M240 220c6-40 40-60 88-66"/></g>
+  <g fill="#9FD7A8"><ellipse cx="222" cy="150" rx="14" ry="6" transform="rotate(-30 222 150)"/><ellipse cx="262" cy="160" rx="14" ry="6" transform="rotate(30 262 160)"/></g>
+  <defs><g id="fl"><g fill="none" stroke-width="6" stroke-linecap="round"><path d="M0 0c-24-30 24-30 0 0"/><path d="M0 0c30-24 30 24 0 0"/><path d="M0 0c24 30-24 30 0 0"/><path d="M0 0c-30 24-30-24 0 0"/><path d="M0 0c-6-34 26-20 0 0" /></g></g></defs>
+  <g stroke="#B9A7D6"><use href="#fl" x="200" y="88"/></g><circle cx="200" cy="88" r="7" fill="#F6D774"/>
+  <g stroke="#F2A9A0"><use href="#fl" x="240" y="76"/></g><circle cx="240" cy="76" r="7" fill="#F6D774"/>
+  <g stroke="#F6D774"><use href="#fl" x="286" y="92"/></g><circle cx="286" cy="92" r="7" fill="#E9B949"/>
+  <g stroke="#8670A8"><use href="#fl" x="154" y="150"/></g><circle cx="154" cy="150" r="6" fill="#F6D774"/>
+  <g stroke="#F7B8C4"><use href="#fl" x="328" y="154"/></g><circle cx="328" cy="154" r="6" fill="#F6D774"/>
+  <path d="M196 220l12-44h64l12 44z" fill="#5E487E"/><path d="M208 176h64l-4 10h-56z" fill="#7A62A0"/>
+  <text x="240" y="208" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="12" fill="#FBF3D5">riomista</text>
+</svg>

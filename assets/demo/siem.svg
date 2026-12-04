@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 240">
+  <defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FBF3D5"/><stop offset="1" stop-color="#F5E7B8"/></linearGradient></defs>
+  <rect width="480" height="240" fill="url(#b)"/>
+  <rect x="40" y="26" width="270" height="190" rx="14" fill="#2D2440"/>
+  <g fill="#4A3E63"><circle cx="58" cy="44" r="4"/><circle cx="72" cy="44" r="4"/><circle cx="86" cy="44" r="4"/></g>
+  <g font-family="monospace" font-size="10"><text x="56" y="74" fill="#B9A7D6">[10:42:07] GET /admin  200</text><text x="56" y="94" fill="#B9A7D6">[10:42:09] POST /login 401</text><text x="56" y="114" fill="#F6D774">[10:42:10] POST /login 401  x5</text><text x="56" y="134" fill="#F2A9A0">[10:42:11] ALERT brute-force</text><text x="56" y="154" fill="#B9A7D6">[10:42:15] decoy:ssh  touched</text><text x="56" y="174" fill="#9FE0B4">[10:42:16] ip blocked ✓</text><text x="56" y="198" fill="#7A6C94">$ python siem.py --watch_</text></g>
+  <g transform="translate(330 40)"><rect width="112" height="176" rx="14" fill="#fff" stroke="#EFE0AE"/>
+  <path d="M56 30l28 10v22c0 22-28 36-28 36s-28-14-28-36V40z" fill="#EDE5F8" stroke="#5E487E" stroke-width="3"/>
+  <path d="M45 62l8 8 15-16" stroke="#5E487E" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="56" y="124" text-anchor="middle" font-family="sans-serif" font-size="11" font-weight="700" fill="#1F1D26">3 alerts</text>
+  <rect x="18" y="136" width="76" height="8" rx="4" fill="#F2E3E0"/><rect x="18" y="136" width="52" height="8" rx="4" fill="#E79A8C"/>
+  <rect x="18" y="152" width="76" height="8" rx="4" fill="#EDE5F8"/><rect x="18" y="152" width="30" height="8" rx="4" fill="#8670A8"/></g>
+</svg>
